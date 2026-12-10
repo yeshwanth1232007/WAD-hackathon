@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #f4f7fb; --surface: #ffffff; --surface2: #eef2f7; --text: #0a1633; --muted: #5b6b82; --border: #e2e8f0; --accent: #10b981; --accent2: #0d9488; }
+.dark { --bg: #050d1f; --surface: #0f2044; --surface2: #16294f; --text: #f1f5f9; --muted: #94a3b8; --border: #1e3a5f; --accent: #10b981; --accent2: #2dd4bf; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); transition: background .3s, color .3s; }
+a { color: inherit; }
+input, select, textarea { font: inherit; }
+.glass { background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; box-shadow: 0 8px 32px rgba(2,6,23,.08); }
+.dark .glass { background: rgba(15,32,68,.72); backdrop-filter: blur(12px); box-shadow: 0 8px 32px rgba(0,0,0,.35); }
+.card-hover { transition: transform .2s, box-shadow .2s; }
+.card-hover:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(2,6,23,.14); }
+.btn-primary { background: linear-gradient(135deg,#10b981,#0d9488); color:#fff; font-weight:600; border-radius:.75rem; padding:.65rem 1.25rem; border:0; cursor:pointer; transition: opacity .2s, transform .15s; }
+.btn-primary:hover { opacity:.92; } .btn-primary:disabled { opacity:.5; cursor:not-allowed; }
+.btn-ghost { background: var(--surface2); color: var(--text); font-weight:600; border-radius:.75rem; padding:.65rem 1.25rem; border:1px solid var(--border); cursor:pointer; }
+.input { width:100%; background: var(--surface); border:1px solid var(--border); border-radius:.75rem; padding:.65rem .9rem; color: var(--text); outline:none; }
+.input:focus { border-color:#10b981; box-shadow: 0 0 0 3px rgba(16,185,129,.18); }
+.label { display:block; font-size:.8rem; font-weight:600; margin-bottom:.35rem; color: var(--muted); }
+.grad-text { background: linear-gradient(135deg,#10b981,#2dd4bf,#38bdf8); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.grad-hero { background: linear-gradient(135deg,#0a1633 0%,#0f2044 45%,#064e3b 100%); }
+.skel { border-radius:.75rem; background: linear-gradient(90deg, var(--surface2) 25%, var(--border) 50%, var(--surface2) 75%); background-size:200% 100%; animation: shimmer 1.4s infinite; }
+@keyframes shimmer { to { background-position:-200% 0; } }
+::-webkit-scrollbar { width:8px; height:8px; } ::-webkit-scrollbar-thumb { background:#334155; border-radius:8px; }
